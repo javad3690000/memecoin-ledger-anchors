@@ -1,0 +1,1 @@
+{"head":"08a7fa715ab3b51837b60f704bb8e6cbf3bfba1d6ef6d33dd20e802c3058d5ca","observed_utc":"2026-12-13T00:18:29.846593+00:00","seq":1140605}
